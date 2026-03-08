@@ -1,0 +1,167 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.84,0:00:25.44,Default,,0,0,0,,(WHIRRING)
+Dialogue: 0,0:00:33.13,0:00:34.57,Default,,0,0,0,,(ELECTRICITY CRACKLING)
+Dialogue: 0,0:01:13.12,0:01:14.36,Default,,0,0,0,,(SUSPENSEFUL MUSIC PLAYING)
+Dialogue: 0,0:01:53.16,0:01:54.56,Default,,0,0,0,,Once again,
+Dialogue: 0,0:01:54.64,0:01:58.96,Default,,0,0,0,,I am free to smite the world\Nas I did in days long past.
+Dialogue: 0,0:02:00.84,0:02:03.40,Default,,0,0,0,,MAN: When the evil,\Nshape-shifting wizard Aku
+Dialogue: 0,0:02:03.48,0:02:06.44,Default,,0,0,0,,arose from the bowels of hate\Nto ravage our homeland,
+Dialogue: 0,0:02:06.96,0:02:09.16,Default,,0,0,0,,I was a young emperor at the time
+Dialogue: 0,0:02:09.36,0:02:11.76,Default,,0,0,0,,and was helpless against his powers.
+Dialogue: 0,0:02:11.96,0:02:15.52,Default,,0,0,0,,But I remembered\Nour grandfather's grandfather's story
+Dialogue: 0,0:02:15.60,0:02:19.04,Default,,0,0,0,,of three monks\Nwho were gifted with mystical powers.
+Dialogue: 0,0:02:19.48,0:02:22.32,Default,,0,0,0,,I rode to the highest peak\Nof the mountainside,
+Dialogue: 0,0:02:22.40,0:02:26.72,Default,,0,0,0,,where the monks agreed to forge me\Nan enchanted sword with great magic.
+Dialogue: 0,0:02:28.68,0:02:31.64,Default,,0,0,0,,Armed with the sword\Nand the hope of my people,
+Dialogue: 0,0:02:31.76,0:02:34.40,Default,,0,0,0,,I plunged into battle against Aku.
+Dialogue: 0,0:02:34.48,0:02:38.44,Default,,0,0,0,,His evil was no match\Nfor the power of righteousness.
+Dialogue: 0,0:02:38.52,0:02:40.04,Default,,0,0,0,,And with the sword's magic,
+Dialogue: 0,0:02:40.12,0:02:43.60,Default,,0,0,0,,Aku's demon forces\Nwere implanted into the earth,
+Dialogue: 0,0:02:43.69,0:02:48.01,Default,,0,0,0,,forever petrifying him into the wasteland\Nthat he created.
+Dialogue: 0,0:02:53.32,0:02:57.64,Default,,0,0,0,,Through years of hard work,\Nwe have rebuilt our glorious past
+Dialogue: 0,0:02:58.48,0:03:02.64,Default,,0,0,0,,with hopes never to encounter\Nsuch an evil as Aku again.
+Dialogue: 0,0:03:03.00,0:03:05.00,Default,,0,0,0,,(DOG BARKING)
+Dialogue: 0,0:03:07.69,0:03:09.73,Default,,0,0,0,,Always be alert, my son,
+Dialogue: 0,0:03:10.08,0:03:14.20,Default,,0,0,0,,for the presence of evil\Nis sometimes right behind you.
+Dialogue: 0,0:03:26.68,0:03:28.04,Default,,0,0,0,,(EERIE MUSIC PLAYING)
+Dialogue: 0,0:03:42.52,0:03:44.00,Default,,0,0,0,,(TOLLING)
+Dialogue: 0,0:03:45.13,0:03:46.45,Default,,0,0,0,,No, it cannot be.
+Dialogue: 0,0:03:53.24,0:03:54.28,Default,,0,0,0,,Aku!
+Dialogue: 0,0:04:35.16,0:04:36.28,Default,,0,0,0,,The sword!
+Dialogue: 0,0:04:37.28,0:04:38.80,Default,,0,0,0,,Not this time.
+Dialogue: 0,0:04:39.72,0:04:41.20,Default,,0,0,0,,(EMPEROR SCREAMS)
+Dialogue: 0,0:04:43.64,0:04:45.40,Default,,0,0,0,,Mother, Aku has returned.
+Dialogue: 0,0:04:45.80,0:04:48.96,Default,,0,0,0,,Do as we have planned.\NOur future depends on it.
+Dialogue: 0,0:04:55.88,0:04:58.52,Default,,0,0,0,,(EVIL LAUGHTER)
+Dialogue: 0,0:05:19.68,0:05:20.92,Default,,0,0,0,,(ORIENTAL MUSIC PLAYING)
+Dialogue: 0,0:06:04.04,0:06:05.44,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:06:28.64,0:06:30.00,Default,,0,0,0,,(MUSIC CONTINUES)
+Dialogue: 0,0:07:10.68,0:07:12.40,Default,,0,0,0,,(NICKERS)
+Dialogue: 0,0:07:34.16,0:07:35.48,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:07:36.44,0:07:37.64,Default,,0,0,0,,(NEIGHING)
+Dialogue: 0,0:07:58.96,0:08:00.16,Default,,0,0,0,,(SLOW MUSIC PLAYING)
+Dialogue: 0,0:08:19.40,0:08:20.84,Default,,0,0,0,,(UPBEAT MUSIC PLAYING)
+Dialogue: 0,0:09:03.28,0:09:04.76,Default,,0,0,0,,(MIDDLE EASTERN MUSIC PLAYING)
+Dialogue: 0,0:09:20.92,0:09:22.24,Default,,0,0,0,,(FAN FARE PLAYING)
+Dialogue: 0,0:09:44.76,0:09:46.32,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:10:08.96,0:10:10.60,Default,,0,0,0,,(MNGUNG)
+Dialogue: 0,0:10:16.56,0:10:18.48,Default,,0,0,0,,(BRAYING)
+Dialogue: 0,0:10:36.12,0:10:37.56,Default,,0,0,0,,(RUSSIAN FOLK MUSIC PLAYING)
+Dialogue: 0,0:10:52.20,0:10:53.44,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:11:09.61,0:11:11.65,Default,,0,0,0,,(SIZZLING)
+Dialogue: 0,0:11:37.68,0:11:38.92,Default,,0,0,0,,(MELLOW MUSIC PLAYING)
+Dialogue: 0,0:12:44.56,0:12:45.88,Default,,0,0,0,,(RUMBLING)
+Dialogue: 0,0:12:57.84,0:12:59.04,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:13:34.64,0:13:35.96,Default,,0,0,0,,(SOMBER MUSIC PLAYING)
+Dialogue: 0,0:14:11.48,0:14:14.28,Default,,0,0,0,,(CREAKING)
+Dialogue: 0,0:14:29.60,0:14:30.60,Default,,0,0,0,,Brake.
+Dialogue: 0,0:14:33.80,0:14:35.60,Default,,0,0,0,,(PANTING)
+Dialogue: 0,0:14:44.76,0:14:46.76,Default,,0,0,0,,Here's some water, my emperor.
+Dialogue: 0,0:14:48.80,0:14:49.92,Default,,0,0,0,,None for him!
+Dialogue: 0,0:14:50.36,0:14:51.84,Default,,0,0,0,,I'm sorry, emperor.
+Dialogue: 0,0:14:53.16,0:14:54.48,Default,,0,0,0,,Water.
+Dialogue: 0,0:14:54.56,0:14:55.76,Default,,0,0,0,,Water.
+Dialogue: 0,0:14:55.84,0:14:56.88,Default,,0,0,0,,Water.
+Dialogue: 0,0:14:57.13,0:14:58.73,Default,,0,0,0,,I said no water!
+Dialogue: 0,0:15:01.08,0:15:02.12,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:02.36,0:15:03.56,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:15:08.12,0:15:10.20,Default,,0,0,0,,He has returned.
+Dialogue: 0,0:15:11.80,0:15:13.24,Default,,0,0,0,,Insubordinate fool.
+Dialogue: 0,0:15:13.32,0:15:15.24,Default,,0,0,0,,No one attacks Aku's minions.
+Dialogue: 0,0:15:15.56,0:15:17.20,Default,,0,0,0,,Destroy him.
+Dialogue: 0,0:15:57.96,0:15:59.52,Default,,0,0,0,,My...son.
+Dialogue: 0,0:16:10.20,0:16:12.24,Default,,0,0,0,,What has happened to our land, Father?
+Dialogue: 0,0:16:12.80,0:16:16.88,Default,,0,0,0,,My son, it has been many years\Nsince that fateful day
+Dialogue: 0,0:16:16.96,0:16:19.32,Default,,0,0,0,,that Aku returned from his imprisonment.
+Dialogue: 0,0:16:22.44,0:16:26.76,Default,,0,0,0,,Enslaved we have become,\Nto unearth the riches of our land
+Dialogue: 0,0:16:26.88,0:16:29.44,Default,,0,0,0,,so that Aku can strengthen his powers
+Dialogue: 0,0:16:29.80,0:16:32.28,Default,,0,0,0,,and begin to take over the world.
+Dialogue: 0,0:16:32.68,0:16:35.12,Default,,0,0,0,,(EVIL LAUGHTER)
+Dialogue: 0,0:16:39.20,0:16:42.20,Default,,0,0,0,,Do not worry, Father,\Nfor with the power of this sword,
+Dialogue: 0,0:16:42.28,0:16:43.44,Default,,0,0,0,,I will vanquish Aku,
+Dialogue: 0,0:16:44.04,0:16:47.04,Default,,0,0,0,,sending him back into the pit of hate\Nfrom which he came.
+Dialogue: 0,0:16:49.96,0:16:50.96,Default,,0,0,0,,No!
+Dialogue: 0,0:16:55.84,0:16:57.36,Default,,0,0,0,,I thought once like you.
+Dialogue: 0,0:16:57.44,0:16:58.92,Default,,0,0,0,,But the sword is only a tool.
+Dialogue: 0,0:16:59.24,0:17:02.56,Default,,0,0,0,,What power has it\Ncompared to the hand that wields it?
+Dialogue: 0,0:17:02.92,0:17:07.24,Default,,0,0,0,,Evil is clever,\Nand deception is its most powerful weapon.
+Dialogue: 0,0:17:07.84,0:17:10.04,Default,,0,0,0,,Let the sword guide you to your fate,
+Dialogue: 0,0:17:10.12,0:17:14.44,Default,,0,0,0,,but let your mind set free\Nthe path to your destiny.
+Dialogue: 0,0:17:17.84,0:17:19.52,Default,,0,0,0,,(NEIGHS)
+Dialogue: 0,0:17:19.76,0:17:21.52,Default,,0,0,0,,I will not fail you, Father.
+Dialogue: 0,0:17:27.00,0:17:31.08,Default,,0,0,0,,Be wary, my son, for evil finds a way.
+Dialogue: 0,0:17:31.60,0:17:32.96,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:17:51.64,0:17:53.92,Default,,0,0,0,,(NEIGHING)
+Dialogue: 0,0:17:57.28,0:18:00.04,Default,,0,0,0,,(DEMONS SCREECHING)
+Dialogue: 0,0:18:00.49,0:18:02.13,Default,,0,0,0,,The mist is full of demons.
+Dialogue: 0,0:18:02.28,0:18:03.32,Default,,0,0,0,,Aku is near.
+Dialogue: 0,0:18:16.60,0:18:19.52,Default,,0,0,0,,Aku!
+Dialogue: 0,0:18:34.40,0:18:35.60,Default,,0,0,0,,(RUMBLING)
+Dialogue: 0,0:18:52.16,0:18:55.92,Default,,0,0,0,,Who dares to summon the master of masters,
+Dialogue: 0,0:18:56.48,0:19:00.80,Default,,0,0,0,,the deliverer of darkness,\Nthe shogun of sorrow, Aku?
+Dialogue: 0,0:19:03.00,0:19:06.16,Default,,0,0,0,,I am the lost son\Nof the land that you have pillaged.
+Dialogue: 0,0:19:06.48,0:19:08.44,Default,,0,0,0,,I am here to reclaim it...
+Dialogue: 0,0:19:08.68,0:19:10.84,Default,,0,0,0,,For my people, for my father...
+Dialogue: 0,0:19:10.96,0:19:12.52,Default,,0,0,0,,For my birthright.
+Dialogue: 0,0:19:12.68,0:19:14.08,Default,,0,0,0,,(LAUGHTER)
+Dialogue: 0,0:19:14.32,0:19:15.56,Default,,0,0,0,,Fool!
+Dialogue: 0,0:19:16.00,0:19:18.80,Default,,0,0,0,,No mortal can hurt the great Aku.
+Dialogue: 0,0:19:19.84,0:19:21.00,Default,,0,0,0,,(GROANS)
+Dialogue: 0,0:19:22.00,0:19:23.04,Default,,0,0,0,,That sword.
+Dialogue: 0,0:19:23.36,0:19:25.28,Default,,0,0,0,,I remember that blade.
+Dialogue: 0,0:19:25.80,0:19:28.12,Default,,0,0,0,,I recognize your blood.
+Dialogue: 0,0:19:28.32,0:19:32.64,Default,,0,0,0,,You are the son of the fool\Nwho imprisoned me those many years ago.
+Dialogue: 0,0:19:33.76,0:19:35.04,Default,,0,0,0,,No matter.
+Dialogue: 0,0:19:35.36,0:19:39.68,Default,,0,0,0,,Neither he nor the sword\Nhad the power to slay me forever.
+Dialogue: 0,0:19:40.48,0:19:42.72,Default,,0,0,0,,And neither do you.
+Dialogue: 0,0:19:43.04,0:19:44.32,Default,,0,0,0,,(DRAMATIC MUSIC PLAYING)
+Dialogue: 0,0:19:56.84,0:19:57.80,Default,,0,0,0,,(GROANS)
+Dialogue: 0,0:20:09.64,0:20:11.84,Default,,0,0,0,,No matter what form you take, Aku,
+Dialogue: 0,0:20:12.01,0:20:14.41,Default,,0,0,0,,you will never defeat\Nthe side of righteousness.
+Dialogue: 0,0:20:31.76,0:20:33.08,Default,,0,0,0,,(MUSIC CONTINUES)
+Dialogue: 0,0:21:12.52,0:21:13.48,Default,,0,0,0,,Now, demon...
+Dialogue: 0,0:21:13.56,0:21:15.40,Default,,0,0,0,,With the blessings of righteousness
+Dialogue: 0,0:21:15.48,0:21:17.56,Default,,0,0,0,,and the power of the sacred blade,
+Dialogue: 0,0:21:17.64,0:21:21.04,Default,,0,0,0,,I cast thee back to the vile pit\Nfrom which you came.
+Dialogue: 0,0:21:21.13,0:21:22.21,Default,,0,0,0,,(SCREECHING)
+Dialogue: 0,0:21:38.92,0:21:40.04,Default,,0,0,0,,(GROANS)
+Dialogue: 0,0:21:45.32,0:21:49.64,Default,,0,0,0,,You might have beaten me now,\Nbut I will destroy you in the future.
+Dialogue: 0,0:21:50.92,0:21:53.24,Default,,0,0,0,,There is no future for you, Aku.
+Dialogue: 0,0:21:53.32,0:21:55.48,Default,,0,0,0,,I disagree.
+Dialogue: 0,0:21:55.69,0:21:57.65,Default,,0,0,0,,(HIGH-PITCHED SQUEALING)
+Dialogue: 0,0:21:57.88,0:21:59.00,Default,,0,0,0,,What trickery is this?
+Dialogue: 0,0:22:01.12,0:22:02.08,Default,,0,0,0,,Aku!
+Dialogue: 0,0:22:05.48,0:22:07.32,Default,,0,0,0,,Do not worry, Samurai.
+Dialogue: 0,0:22:07.64,0:22:09.40,Default,,0,0,0,,You will see me again.
+Dialogue: 0,0:22:09.88,0:22:13.60,Default,,0,0,0,,But next time\Nyou will not be so fortunate.
+Dialogue: 0,0:22:14.12,0:22:16.56,Default,,0,0,0,,(SCREAMS)
+Dialogue: 0,0:22:20.56,0:22:21.60,Default,,0,0,0,,{\i1}J' Got to be back{\i0}
+Dialogue: 0,0:22:21.68,0:22:22.72,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:22.80,0:22:23.84,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:24.00,0:22:25.04,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:25.16,0:22:26.28,Default,,0,0,0,,{\i1}J' Got to be back{\i0}
+Dialogue: 0,0:22:26.36,0:22:27.32,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:27.40,0:22:28.36,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:28.44,0:22:29.84,Default,,0,0,0,,{\i1}J' Jack Jack Jack Jack{\i0}
+Dialogue: 0,0:22:29.92,0:22:30.96,Default,,0,0,0,,{\i1}J' Got to be back{\i0}
+Dialogue: 0,0:22:31.04,0:22:32.00,Default,,0,0,0,,{\i1}J' Back to the past{\i0}
+Dialogue: 0,0:22:32.08,0:22:33.32,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:33.40,0:22:34.52,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:37.64,0:22:39.40,Default,,0,0,0,,{\i1}J' Jack Jack Jack Jack{\i0}
+Dialogue: 0,0:22:42.76,0:22:43.80,Default,,0,0,0,,{\i1}J' Watch out{\i0}
+Dialogue: 0,0:22:43.88,0:22:44.88,Default,,0,0,0,,{\i1}J' Got to be back{\i0}
+Dialogue: 0,0:22:44.96,0:22:45.96,Default,,0,0,0,,{\i1}J' Jack Jack Jack Jack{\i0}
+Dialogue: 0,0:22:46.08,0:22:47.04,Default,,0,0,0,,{\i1}J' Samurai Jack{\i0}
+Dialogue: 0,0:22:47.12,0:22:48.32,Default,,0,0,0,,{\i1}J' Watch out J'{\i0}
